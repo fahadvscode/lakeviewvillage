@@ -9,8 +9,8 @@ import { IMAGES } from "@/lib/images"
 import { ArrowRight, ArrowUpRight, Check } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Pier House Towns by Branthaven | 3-Storey Townhomes from $799K",
-  description: "Pier House Towns at Lakeview Village Mississauga: traditional 3-storey non-stacked townhomes by Branthaven with private driveways, attached garages, up to 5 bedrooms (1,255-2,195 sq. ft.). Near Long Branch GO. Register for VIP pricing.",
+  title: "Pier House Towns by Branthaven | Lakeview Village",
+  description: "Pier House Towns by Branthaven: 3-storey townhomes with private driveways, attached garages, up to 5 bedrooms, 1,255-2,195 sq ft, near Long Branch GO.",
   keywords: ["Pier House Towns", "Branthaven townhomes", "Lakeview Village townhomes", "Mississauga townhomes for sale", "3-storey townhomes Mississauga", "waterfront townhomes GTA"],
   alternates: {
     canonical: `${SITE_URL}/pier-house`
@@ -371,7 +371,7 @@ export default function PierHousePage() {
                 <span className="italic">Pier House Towns</span>
               </h2>
               <p className="mt-6 text-muted-foreground leading-relaxed">
-                Be first to receive floor plans, pricing, and exclusive incentives 
+                Be first to receive floor plans, pricing, and VIP incentives 
                 for Pier House Towns by Branthaven. Our team will guide you through 
                 the pre-construction purchase process.
               </p>
@@ -382,7 +382,7 @@ export default function PierHousePage() {
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="mt-1 h-1.5 w-1.5 bg-primary" />
-                  <span className="text-muted-foreground">Exclusive pre-construction pricing</span>
+                  <span className="text-muted-foreground">VIP pre-construction pricing</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="mt-1 h-1.5 w-1.5 bg-primary" />

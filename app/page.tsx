@@ -3,7 +3,7 @@ import Link from "next/link"
 import type { Metadata } from "next"
 import { Button } from "@/components/ui/button"
 import { RegisterForm } from "@/components/register-form"
-import { AboutRealtor } from "@/components/about-realtor"
+import { AboutAdvisor } from "@/components/about-advisor"
 import { TownhomeProductSchema, BreadcrumbSchema } from "@/components/seo/json-ld"
 import { VisibleAIAnswers } from "@/components/seo/ai-answer-blocks"
 import { LastUpdated } from "@/components/last-updated"
@@ -165,7 +165,7 @@ export default function HomePage() {
                 <span className="italic">{AURA.seoProductName}?</span>
               </h2>
               <p className="mt-6 leading-relaxed text-muted-foreground">
-                {AURA.seoProductName} are an exclusive collection of {AURA.productType} by{" "}
+                {AURA.seoProductName} are a collection of {AURA.productType} by{" "}
                 {AURA.builder} in {AURA.communityName}, Mississauga—one of the GTA&apos;s most
                 ambitious waterfront revitalizations. Phase 1 delivers approximately{" "}
                 {AURA.phase1Units} homes with contemporary architecture, private outdoor spaces,
@@ -385,7 +385,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <AboutRealtor />
+      <AboutAdvisor />
     </>
   )
 }

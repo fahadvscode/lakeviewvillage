@@ -35,8 +35,8 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Lifestyle & Investment | Is Lakeview Village a Good Investment?",
-  description: "Lakeview Village lifestyle: waterfront living near Long Branch GO (20-25 min to Toronto). Investment potential in $275M master-planned community. Parks, trails, transit, and urban conveniences.",
+  title: "Is Lakeview Village a Good Investment? | Lifestyle",
+  description: "Lakeview Village lifestyle: waterfront living near Long Branch GO, 20-25 min to Toronto. Parks, trails, transit, and a $275M master-planned community.",
   keywords: ["Aura Lakeview Village Townhomes", "Lakeview Village investment", "is Lakeview Village a good investment", "Mississauga waterfront lifestyle", "Long Branch GO townhomes", "Lakeview Village transit", "Lakeview Square", "Jim Tovey pier", "Lakeview Village Innovation District", "Canada longest pier Great Lakes"],
   alternates: {
     canonical: `${SITE_URL}/lifestyle`
@@ -80,7 +80,7 @@ const lifeByTheLake = [
   {
     icon: Building2,
     title: "Lakeview Square",
-    description: "The heart of the community—a vibrant hub with grocery, restaurants, brewpub, and year-round events. Summer fountains and music give way to winter festivals and seasonal lights. Always alive with energy."
+    description: "The heart of the community—a lively hub with grocery, restaurants, brewpub, and year-round events. Summer fountains and music give way to winter festivals and seasonal lights. Always alive with energy."
   },
   {
     icon: TreePine,
@@ -238,7 +238,7 @@ export default function LifestylePage() {
               <span className="text-balance">The Lakeview Lifestyle</span>
             </h2>
             <p className="mt-4 text-muted-foreground">
-              Wake up steps from Lake Ontario. Walk the waterfront trails. Enjoy world-class 
+              Wake up steps from Lake Ontario. Walk the waterfront trails. Enjoy waterfront 
               amenities while staying connected to everything the GTA has to offer.
             </p>
             <LastUpdated className="mt-4" />
@@ -503,7 +503,7 @@ export default function LifestylePage() {
             <Card>
               <CardContent className="p-8">
                 <RegisterForm
-                  title="Get Exclusive Access"
+                  title="Get VIP Access"
                   subtitle="Register for VIP pricing, floorplans, and investment updates."
                   project="aura"
                 />

@@ -416,7 +416,7 @@ export default function ComparePage() {
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="mt-1 h-1.5 w-1.5 bg-primary" />
-                  <span className="text-muted-foreground">Exclusive incentives and pricing</span>
+                  <span className="text-muted-foreground">VIP incentives and pricing</span>
                 </li>
               </ul>
             </div>

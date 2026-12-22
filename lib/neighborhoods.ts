@@ -19,7 +19,7 @@ export const neighborhoods: Neighborhood[] = [
     slug: 'long-branch',
     name: 'Long Branch',
     metaTitle: 'Townhomes in Long Branch | Lakeview Village Near GO Station',
-    metaDescription: 'Discover new townhomes in Long Branch, Toronto. Lakeview Village offers Pier House and Aura Towns minutes from Long Branch GO Station—20 minutes to Union. Pre-construction from $799K and mid-$500Ks.',
+    metaDescription: 'New townhomes in Long Branch: Pier House from $799K and Aura Towns from the mid-$500Ks, minutes to Long Branch GO and 20 minutes to Union.',
     h1: 'Townhomes in Long Branch',
     intro: 'Long Branch is one of Toronto’s most sought-after waterfront neighbourhoods. Lakeview Village townhomes sit just minutes from Long Branch GO Station, putting downtown Toronto within easy reach.',
     paragraphs: [
@@ -41,7 +41,7 @@ export const neighborhoods: Neighborhood[] = [
     slug: 'port-credit',
     name: 'Port Credit',
     metaTitle: 'Townhomes Near Port Credit | Lakeview Village Mississauga',
-    metaDescription: 'New townhomes near Port Credit at Lakeview Village. Pier House and Aura Towns offer waterfront living 10 minutes from Port Credit’s shops and marina. From $799K and mid-$500Ks.',
+    metaDescription: 'New townhomes near Port Credit at Lakeview Village: Pier House from $799K, Aura Towns from the mid-$500Ks, 10 minutes to Port Credit shops and marina.',
     h1: 'Townhomes Near Port Credit',
     intro: 'Port Credit is Mississauga’s waterfront village—a walkable hub with restaurants, shops, and marina life. Lakeview Village townhomes are about 10 minutes away, offering new waterfront housing with a different pace.',
     paragraphs: [
@@ -62,8 +62,8 @@ export const neighborhoods: Neighborhood[] = [
   {
     slug: 'south-mississauga',
     name: 'South Mississauga',
-    metaTitle: 'Townhomes in South Mississauga | Lakeview Village Waterfront',
-    metaDescription: 'New townhomes in South Mississauga at Lakeview Village. Waterfront living with Pier House (from $799K) and Aura Towns (mid-$500Ks). Near QEW, GO Transit, and Lake Ontario.',
+    metaTitle: 'Townhomes in South Mississauga | Lakeview Waterfront',
+    metaDescription: 'New townhomes in South Mississauga at Lakeview Village: Pier House from $799K, Aura Towns from the mid-$500Ks, near the QEW, GO Transit and Lake Ontario.',
     h1: 'Townhomes in South Mississauga',
     intro: 'South Mississauga—from Clarkson to the Toronto border—combines waterfront access, transit, and established neighbourhoods. Lakeview Village adds new townhome supply in this high-demand corridor.',
     paragraphs: [

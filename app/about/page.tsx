@@ -21,8 +21,8 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "About Lakeview Village | 177-Acre Waterfront Community Mississauga",
-  description: "Lakeview Village: 177-acre master-planned waterfront community in Mississauga on the former Lakeview Generating Station site. 7 districts, 5,000-7,000 homes, Jim Tovey Conservation Area. Near Long Branch GO.",
+  title: "About Lakeview Village | 177-Acre Waterfront Community",
+  description: "Lakeview Village: a 177-acre waterfront community in Mississauga on the former Lakeview Generating Station site. 7 districts, 5,000-7,000 homes.",
   keywords: ["Lakeview Village Mississauga", "what is Lakeview Village", "Lakeview master plan", "Mississauga waterfront community", "LCPL development"],
   alternates: {
     canonical: `${SITE_URL}/about`
@@ -49,7 +49,7 @@ const districts = [
   },
   {
     name: "The Marina",
-    description: "A residential district featuring waterfront living and stunning views of Lake Ontario."
+    description: "A residential district featuring waterfront living and open views of Lake Ontario."
   },
   {
     name: "Inspiration Point",
@@ -74,7 +74,7 @@ const highlights = [
   {
     icon: TreePine,
     title: "26-Hectare Conservation Area",
-    description: "Jim Tovey Lakeview Conservation Area provides a green oasis with trails, meadows, and natural habitats."
+    description: "Jim Tovey Lakeview Conservation Area provides a green space with trails, meadows, and natural habitats."
   },
   {
     icon: Building2,
@@ -164,7 +164,7 @@ export default function AboutPage() {
                 <span className="text-balance">From Industrial Past to Waterfront Future</span>
               </h2>
               <p className="mt-4 text-muted-foreground">
-                Lakeview Village is redefining Mississauga&apos;s waterfront on the former 
+                Lakeview Village is reshaping Mississauga&apos;s waterfront on the former 
                 site of the Lakeview Generating Station. This ambitious project by Lakeview 
                 Community Partners Limited (LCPL) will create a pedestrian-friendly, 
                 environmentally-sustainable community with thousands of new homes.
@@ -172,12 +172,12 @@ export default function AboutPage() {
               <p className="mt-4 text-muted-foreground">
                 The master plan includes a diverse mix of housing types, with ground-oriented 
                 townhomes offering families the rare opportunity to live steps from Lake Ontario. 
-                Seven distinct districts will provide unique experiences, from the bustling 
+                Seven distinct districts will provide unique experiences, from the lively 
                 Lakeview Square to the serene Inspiration Point waterfront park.
               </p>
               <p className="mt-4 text-muted-foreground">
                 A major feature is the 26-hectare Jim Tovey Lakeview Conservation Area, 
-                which will serve as a green oasis in the heart of the city. The waterfront 
+                which will serve as a green space in the centre of the city. The waterfront 
                 promenade will link existing parks with new boardwalks, beaches, and trails.
               </p>
               <div className="mt-8">
@@ -320,7 +320,7 @@ export default function AboutPage() {
               <p className="mt-4 text-muted-foreground">
                 Lakeview Village is located near Lakeshore Road and Dixie Road in 
                 south-east Mississauga, where the city&apos;s waterfront meets Toronto&apos;s 
-                urban edge. The community offers unparalleled connectivity:
+                urban edge. The community offers direct connectivity:
               </p>
               <ul className="mt-6 space-y-3">
                 <li className="flex items-start gap-3">

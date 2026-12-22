@@ -10,7 +10,7 @@ import { ArrowRight, ArrowUpRight, Check } from "lucide-react"
 
 export const metadata: Metadata = {
   title: "Aura Towns by Caivan | Modern Townhomes from Mid-$500Ks",
-  description: "Aura Towns at Lakeview Village Mississauga: modern 2-storey condo townhomes by Caivan with 2-3 bedrooms (811-1,138 sq. ft.). Energy-efficient, 6-appliance package. Lowest waterfront townhome entry in GTA. Register now.",
+  description: "Aura Towns at Lakeview Village: 2-storey condo townhomes by Caivan, 2-3 bedrooms, 811-1,138 sq ft, energy-efficient, 6 appliances. Register for pricing.",
   keywords: ["Aura Towns", "Caivan townhomes", "Lakeview Village townhomes", "affordable townhomes Mississauga", "2-storey townhomes", "waterfront condo towns GTA"],
   alternates: {
     canonical: `${SITE_URL}/aura-towns`
@@ -404,7 +404,7 @@ export default function AuraTownsPage() {
                 <span className="italic">Aura Towns</span>
               </h2>
               <p className="mt-6 text-muted-foreground leading-relaxed">
-                Be first to receive floor plans, pricing, and exclusive incentives 
+                Be first to receive floor plans, pricing, and VIP incentives 
                 for Aura Towns by Caivan. Join the waitlist to secure your spot 
                 in this anticipated waterfront community.
               </p>

@@ -4,7 +4,7 @@ import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
-import { WebsiteSchema, RealEstateAgentSchema, LakeviewVillagePlaceSchema } from '@/components/seo/json-ld'
+import { WebsiteSchema, OrganizationSchema, LakeviewVillagePlaceSchema } from '@/components/seo/json-ld'
 import { AIAnswerSection } from '@/components/seo/ai-answer-blocks'
 import { SITE_URL } from '@/lib/site-config'
 import { AURA } from '@/lib/aura-config'
@@ -25,10 +25,7 @@ const ogImage = siteImageUrl(IMAGES.hero, siteUrl)
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: {
-    default: SEO.seoTitleHome,
-    template: `%s | ${AURA.seoProductName}`,
-  },
+  title: SEO.seoTitleHome,
   description: SEO.seoDescriptionHome,
   keywords: [...SECONDARY_KEYWORDS],
   authors: [{ name: AURA.name }],
@@ -95,7 +92,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <WebsiteSchema />
-        <RealEstateAgentSchema />
+        <OrganizationSchema />
         <LakeviewVillagePlaceSchema />
       </head>
       <body className={`${inter.variable} ${playfair.variable} font-sans antialiased`}>

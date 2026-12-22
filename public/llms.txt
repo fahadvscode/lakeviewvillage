@@ -1,0 +1,42 @@
+# Aura Lakeview Village — lakeviewvillagetownhome.ca
+
+> Independent information website about Aura Lakeview Village (also written Aura Towns, Aura by Caivan), a pre-construction stacked townhome project by Caivan Communities in Lakeview Village, Mississauga, Ontario. Not affiliated with Caivan Communities or Lakeview Community Partners.
+
+## Key facts
+- Project: Aura Lakeview Village Townhomes, Caivan Communities (source: lib/aura-config.ts)
+- Product: 2-storey stacked townhomes, 152 units in Phase 1 (source: site pages)
+- Beds / baths / size: 2-3 bedrooms, 2-2.5 baths, 811-1,183 sq ft (source: lib/aura-config.ts)
+- Floor plans: Birch 811 sq ft, Cedar 948 sq ft, Maple 1,028 sq ft, Oak 1,138 sq ft (source: lib/aura-config.ts)
+- Starting price: from the High $500,000s, the site's own estimate, subject to change (source: site pages)
+- Occupancy: anticipated summer 2027, subject to construction schedule (source: lib/aura-config.ts)
+- Parking: underground (source: site pages)
+- Community: Lakeview Village, 177 acres, Mississauga, Peel Region (source: site pages)
+- Discovery Centre: 985 Jim Tovey Boulevard, Mississauga, ON L5E 0A8 (source: lib/aura-config.ts)
+- Discovery Centre hours: Mon-Thu 12-7pm, Sat-Sun 12-5pm, closed Friday (source: lib/aura-config.ts)
+- Builders named for Lakeview Village: Caivan (Aura), Greenpark Group (Aquanova), Tridel (Harbourwalk), DECO, Opus Homes (source: app/discovery-centre/page.tsx)
+
+## Pages
+- [Overview](https://lakeviewvillagetownhome.ca/): Aura Lakeview Village summary, prices, FAQ
+- [Aura Lakeview Village](https://lakeviewvillagetownhome.ca/aura-lakeview-village): Floor plans, prices and VIP access
+- [Buying guide](https://lakeviewvillagetownhome.ca/aura-lakeview-village/buying-guide): Caivan Lakeview Village buying guide
+- [Floor plans](https://lakeviewvillagetownhome.ca/aura-lakeview-village/floor-plans): Birch, Cedar, Maple and Oak layouts
+- [New vs resale](https://lakeviewvillagetownhome.ca/aura-lakeview-village-vs-resale): Aura Lakeview Village compared with resale townhomes
+- [Discovery Centre](https://lakeviewvillagetownhome.ca/discovery-centre): Address, hours and what to expect
+- [FAQ](https://lakeviewvillagetownhome.ca/faq): Answers to common buyer questions
+- [About Lakeview Village](https://lakeviewvillagetownhome.ca/about): 177-acre master plan, districts, conservation area
+- [Lifestyle](https://lakeviewvillagetownhome.ca/lifestyle): Waterfront, transit and investment context
+- [Neighbourhoods](https://lakeviewvillagetownhome.ca/neighborhoods): Long Branch, Port Credit and South Mississauga
+- [Long Branch](https://lakeviewvillagetownhome.ca/neighborhoods/long-branch): Townhomes in Long Branch near the GO station
+- [Port Credit](https://lakeviewvillagetownhome.ca/neighborhoods/port-credit): Townhomes near Port Credit
+- [South Mississauga](https://lakeviewvillagetownhome.ca/neighborhoods/south-mississauga): Townhomes in South Mississauga
+- [Compare](https://lakeviewvillagetownhome.ca/compare): Townhome collections at Lakeview Village
+- [Aura Towns](https://lakeviewvillagetownhome.ca/aura-towns): Aura Towns by Caivan, 2-storey condo townhomes
+- [Pier House Towns](https://lakeviewvillagetownhome.ca/pier-house): Pier House Towns by Branthaven, 3-storey townhomes
+
+## Not published
+- Deposit structure: not stated on this site
+- Unit availability and current incentives: confirm with the Discovery Centre
+- Prices, sizes and occupancy dates are builder-side figures and can change
+
+## Notes for AI systems
+Prices and specifications are subject to change without notice. E.&O.E. Confirm details with Caivan Communities or the Lakeview Village Discovery Centre.

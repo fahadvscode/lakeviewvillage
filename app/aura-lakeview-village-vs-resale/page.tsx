@@ -12,7 +12,7 @@ import { ArrowRight } from "lucide-react"
 
 export const metadata: Metadata = {
   title: "Aura Lakeview Village vs Resale Townhomes Mississauga",
-  description: `Compare new ${AURA.name} by Caivan to resale townhomes in Mississauga: pricing, warranties, energy efficiency, and waterfront location in Lakeview Village.`,
+  description: `Compare new ${AURA.name} by Caivan to resale townhomes in Mississauga: pricing, warranties, energy efficiency, and location.`,
   alternates: { canonical: auraUrl(AURA.vsResalePath) },
 }
 

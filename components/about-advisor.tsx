@@ -19,7 +19,7 @@ const credentials = [
   },
 ]
 
-export function AboutRealtor() {
+export function AboutAdvisor() {
   return (
     <section className="section">
       <div className="page-container">

@@ -22,10 +22,10 @@ export function WebsiteSchema() {
   )
 }
 
-export function RealEstateAgentSchema() {
+export function OrganizationSchema() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "RealEstateAgent",
+    "@type": "Organization",
     name: AURA.seoProductName,
     alternateName: [...AURA.alternateNames],
     description: `Independent pre-construction advisory for ${AURA.seoProductName} by ${AURA.builder} in Mississauga, Ontario.`,
@@ -182,7 +182,7 @@ export function DiscoveryCentreLocalBusinessSchema() {
   const dc = AURA.discoveryCentre
   const schema = {
     "@context": "https://schema.org",
-    "@type": "RealEstateAgent",
+    "@type": "LocalBusiness",
     name: dc.name,
     description: `Visit the ${dc.name} to learn about ${AURA.name} by ${AURA.builder} and the ${AURA.communityName} master plan.`,
     url: `${SITE_URL}/discovery-centre`,

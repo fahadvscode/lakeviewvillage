@@ -8,7 +8,7 @@ import { ArrowRight, MapPin } from "lucide-react"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Townhomes by Neighborhood | Long Branch, Port Credit, South Mississauga",
+  title: "Long Branch, Port Credit & South Mississauga Townhomes",
   description: `Explore ${AURA.name} near Long Branch, Port Credit, and South Mississauga. ${AURA.productType} by ${AURA.builder} in Lakeview Village.`,
   alternates: {
     canonical: `${SITE_URL}/neighborhoods`,

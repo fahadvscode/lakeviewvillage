@@ -76,6 +76,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     },
+    {
+      url: `${SITE_URL}/aura-towns`,
+      lastModified,
+      changeFrequency: 'monthly' as const,
+      priority: 0.75,
+    },
+    {
+      url: `${SITE_URL}/pier-house`,
+      lastModified,
+      changeFrequency: 'monthly' as const,
+      priority: 0.75,
+    },
+    {
+      url: `${SITE_URL}/compare`,
+      lastModified,
+      changeFrequency: 'monthly' as const,
+      priority: 0.65,
+    },
     ...neighborhoodEntries,
   ]
 }
